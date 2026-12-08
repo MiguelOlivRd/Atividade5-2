@@ -1,0 +1,14 @@
+# Patch no vpa-recommender: a recomendação passa a refletir os últimos minutos.
+# O padrão é meia-vida de 24h, e com isso o VPA não reage dentro de um teste de
+# carga de ~15 min (o histórico ocioso domina a recomendação).
+#
+# Aplicar (dentro da VM, na raiz do repositório):
+#   kubectl -n kube-system patch deployment vpa-recommender --patch-file vpa/recommender-patch.yaml
+spec:
+  template:
+    spec:
+      containers:
+        - name: recommender
+          args:
+            - --cpu-histogram-decay-half-life=5m
+            - --memory-histogram-decay-half-life=5m
