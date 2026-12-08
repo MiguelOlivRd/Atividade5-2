@@ -1,0 +1,2 @@
+app=cpu-bound estagios=1200:20 lb=10.5.8.242:5101 inicio=1796697861
+fim=1796698125

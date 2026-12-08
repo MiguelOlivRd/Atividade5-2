@@ -1,0 +1,71 @@
+[2026-12-08 00:37:26] Início: 2 casos pendentes, estágios 60:5,60:20,60:50, resfriamento 120s, término previsto ~2026-12-08 00:55
+[2026-12-08 00:37:29] Diferença de relógio (aqui - VM): 0s
+[2026-12-08 00:37:29] ensaio_cpu_hpa_agressiva: início (hpa/cpu-bound-hpa-agressiva.yaml)
+No resources found
+verticalpodautoscaler.autoscaling.k8s.io "cpu-bound-vpa" deleted from default namespace
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+[2026-12-08 00:38:50] Início: 2 casos pendentes, estágios 60:5,60:20,60:50, resfriamento 120s, término previsto ~2026-12-08 00:56
+[2026-12-08 00:38:53] Diferença de relógio (aqui - VM): 0s
+[2026-12-08 00:38:53] ensaio_cpu_hpa_agressiva: início (hpa/cpu-bound-hpa-agressiva.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.039265s
+aquecimento 2: HTTP 200 em 0.007643s
+aquecimento 3: HTTP 200 em 0.052147s
+NAME                         READY   STATUS    RESTARTS   AGE
+cpu-bound-6bfcd58589-gwwxx   1/1     Running   0          44s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+horizontalpodautoscaler.autoscaling/cpu-bound-hpa created
+[2026-12-08 00:39:46] ensaio_cpu_hpa_agressiva: carga 60:5,60:20,60:50
+[2026-12-08 00:42:47] ensaio_cpu_hpa_agressiva: carga terminada (status 0), registrando a redução por 120s
+[2026-12-08 00:44:49] ensaio_cpu_hpa_agressiva: 719 requisições, 0 com falha; 64 linhas em pods.csv
+[2026-12-08 00:44:49] ensaio_cpu_hpa_agressiva: OK
+[2026-12-08 00:45:23] ensaio_cpu_vpa_inplace: início (vpa/cpu-bound-vpa-inplace.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.029941s
+aquecimento 2: HTTP 200 em 0.008870s
+aquecimento 3: HTTP 200 em 0.033310s
+NAME                         READY   STATUS    RESTARTS   AGE
+cpu-bound-78fd975fb6-nm2f4   1/1     Running   0          43s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/cpu-bound-vpa created
+[2026-12-08 00:46:16] ensaio_cpu_vpa_inplace: carga 60:5,60:20,60:50
+[2026-12-08 00:49:16] ensaio_cpu_vpa_inplace: carga terminada (status 0), registrando a redução por 120s
+[2026-12-08 00:51:18] ensaio_cpu_vpa_inplace: 466 requisições, 0 com falha; 21 linhas em pods.csv
+[2026-12-08 00:51:18] ensaio_cpu_vpa_inplace: OK
+[2026-12-08 00:51:56] Resumo:
+[2026-12-08 00:51:56]   OK       ensaio_cpu_hpa_agressiva
+[2026-12-08 00:51:56]   OK       ensaio_cpu_vpa_inplace

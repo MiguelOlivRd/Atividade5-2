@@ -39,7 +39,8 @@ echo "app=$APP estagios=$STAGES lb=$LB:$PORTA inicio=$(date +%s)" > "$DIR/info.t
 STAGES="$STAGES" "$LOCUST" -f "scripts/locust/$ARQ" --headless \
   --host "http://$LB:$PORTA" \
   --csv "$DIR/locust" --csv-full-history \
-  --html "$DIR/locust.html"
+  --html "$DIR/locust.html" \
+  --exit-code-on-error 0  # requisições com falha (ex.: pod reiniciando) fazem parte do resultado
 
 echo "fim=$(date +%s)" >> "$DIR/info.txt"
 echo "Resultados em $DIR"

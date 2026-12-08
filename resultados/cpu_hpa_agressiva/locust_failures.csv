@@ -1,0 +1,2 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,/v1/cpu_bound/primos,CatchResponseError('Erro HTTP 0'),4,2026-12-08T04:07:43Z,2026-12-08T04:09:34Z

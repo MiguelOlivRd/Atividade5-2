@@ -1,0 +1,2 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,/v1/io_bound/arquivo,CatchResponseError('Erro HTTP 500'),2,2026-12-08T06:06:23Z,2026-12-08T06:06:23Z

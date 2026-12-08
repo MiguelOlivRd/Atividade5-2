@@ -1,0 +1,339 @@
+[2026-12-08 01:00:36] Início: 12 casos pendentes, estágios 120:5,180:20,240:50,180:5,240:50,180:5, resfriamento 600s, término previsto ~2026-12-08 07:36
+[2026-12-08 01:00:38] Diferença de relógio (aqui - VM): 0s
+[2026-12-08 01:00:39] cpu_hpa_agressiva: início (hpa/cpu-bound-hpa-agressiva.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.025940s
+aquecimento 2: HTTP 200 em 0.008157s
+aquecimento 3: HTTP 200 em 0.008712s
+NAME                         READY   STATUS    RESTARTS   AGE
+cpu-bound-7bdcb998d7-z6bpf   1/1     Running   0          39s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+horizontalpodautoscaler.autoscaling/cpu-bound-hpa created
+[2026-12-08 01:01:26] cpu_hpa_agressiva: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 01:20:27] cpu_hpa_agressiva: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 01:30:29] cpu_hpa_agressiva: 4011 requisições, 4 com falha; 299 linhas em pods.csv
+[2026-12-08 01:30:29] cpu_hpa_agressiva: OK
+[2026-12-08 01:31:07] cpu_hpa_conservadora: início (hpa/cpu-bound-hpa-conservadora.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.015607s
+aquecimento 2: HTTP 200 em 0.006834s
+aquecimento 3: HTTP 200 em 0.006159s
+NAME                         READY   STATUS    RESTARTS   AGE
+cpu-bound-6dbd7f48dd-dd4v4   1/1     Running   0          39s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+horizontalpodautoscaler.autoscaling/cpu-bound-hpa created
+[2026-12-08 01:31:55] cpu_hpa_conservadora: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 01:50:56] cpu_hpa_conservadora: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 02:00:58] cpu_hpa_conservadora: 3573 requisições, 2 com falha; 263 linhas em pods.csv
+[2026-12-08 02:00:58] cpu_hpa_conservadora: OK
+[2026-12-08 02:01:41] cpu_vpa_inplace: início (vpa/cpu-bound-vpa-inplace.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.020068s
+aquecimento 2: HTTP 200 em 0.006410s
+aquecimento 3: HTTP 200 em 0.005557s
+NAME                         READY   STATUS    RESTARTS   AGE
+cpu-bound-6899f4775b-9h9kk   1/1     Running   0          35s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/cpu-bound-vpa created
+[2026-12-08 02:02:26] cpu_vpa_inplace: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 02:21:27] cpu_vpa_inplace: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 02:31:29] cpu_vpa_inplace: 3517 requisições, 0 com falha; 114 linhas em pods.csv
+[2026-12-08 02:31:29] cpu_vpa_inplace: OK
+[2026-12-08 02:32:07] cpu_vpa_recreate: início (vpa/cpu-bound-vpa-recreate.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.020319s
+aquecimento 2: HTTP 200 em 0.007536s
+aquecimento 3: HTTP 200 em 0.007984s
+NAME                         READY   STATUS    RESTARTS   AGE
+cpu-bound-666cfd5776-zh56j   1/1     Running   0          34s
+verticalpodautoscalercheckpoint.autoscaling.k8s.io "cpu-bound-vpa-cpu-bound" deleted from default namespace
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/cpu-bound-vpa created
+[2026-12-08 02:32:51] cpu_vpa_recreate: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 02:51:52] cpu_vpa_recreate: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 03:01:54] cpu_vpa_recreate: 3703 requisições, 18 com falha; 114 linhas em pods.csv
+[2026-12-08 03:01:54] cpu_vpa_recreate: OK
+[2026-12-08 03:02:37] io_hpa_agressiva: início (hpa/io-bound-hpa-agressiva.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/io-bound configured
+deployment.apps/io-bound restarted
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "io-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 1.734752s
+aquecimento 2: HTTP 200 em 0.339830s
+aquecimento 3: HTTP 200 em 0.273451s
+NAME                        READY   STATUS    RESTARTS   AGE
+io-bound-674dcb8677-ldvrq   1/1     Running   0          86s
+verticalpodautoscalercheckpoint.autoscaling.k8s.io "cpu-bound-vpa-cpu-bound" deleted from default namespace
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+horizontalpodautoscaler.autoscaling/io-bound-hpa created
+[2026-12-08 03:04:22] io_hpa_agressiva: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 03:23:23] io_hpa_agressiva: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 03:33:25] io_hpa_agressiva: 4738 requisições, 2 com falha; 171 linhas em pods.csv
+[2026-12-08 03:33:25] io_hpa_agressiva: OK
+[2026-12-08 03:34:59] io_hpa_conservadora: início (hpa/io-bound-hpa-conservadora.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/io-bound configured
+deployment.apps/io-bound restarted
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "io-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 1.655661s
+aquecimento 2: HTTP 200 em 0.288042s
+aquecimento 3: HTTP 200 em 0.319582s
+NAME                       READY   STATUS    RESTARTS   AGE
+io-bound-657f56dcf-z62fj   1/1     Running   0          81s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+horizontalpodautoscaler.autoscaling/io-bound-hpa created
+[2026-12-08 03:36:31] io_hpa_conservadora: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 03:55:32] io_hpa_conservadora: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 04:05:34] io_hpa_conservadora: 4760 requisições, 0 com falha; 113 linhas em pods.csv
+[2026-12-08 04:05:34] io_hpa_conservadora: OK
+[2026-12-08 04:07:01] io_vpa_inplace: início (vpa/io-bound-vpa-inplace.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/io-bound configured
+deployment.apps/io-bound restarted
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "io-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 2.325210s
+aquecimento 2: HTTP 200 em 0.404802s
+aquecimento 3: HTTP 200 em 0.263455s
+NAME                       READY   STATUS    RESTARTS   AGE
+io-bound-cbc6db5b5-v45pw   1/1     Running   0          74s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/io-bound-vpa created
+[2026-12-08 04:08:35] io_vpa_inplace: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 04:27:36] io_vpa_inplace: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 04:37:38] io_vpa_inplace: 4726 requisições, 0 com falha; 113 linhas em pods.csv
+[2026-12-08 04:37:38] io_vpa_inplace: OK
+[2026-12-08 04:39:08] io_vpa_recreate: início (vpa/io-bound-vpa-recreate.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/io-bound configured
+deployment.apps/io-bound restarted
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "io-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "io-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 2.220823s
+aquecimento 2: HTTP 200 em 0.418297s
+aquecimento 3: HTTP 200 em 0.273526s
+NAME                        READY   STATUS    RESTARTS   AGE
+io-bound-6bfdd66794-w98cw   1/1     Running   0          87s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/io-bound-vpa created
+[2026-12-08 04:40:45] io_vpa_recreate: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 04:59:46] io_vpa_recreate: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 05:09:48] io_vpa_recreate: 4761 requisições, 0 com falha; 113 linhas em pods.csv
+[2026-12-08 05:09:48] io_vpa_recreate: OK
+[2026-12-08 05:11:12] mem_hpa_agressiva: início (hpa/memory-bound-hpa-agressiva.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/memory-bound restarted
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "memory-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.179467s
+aquecimento 2: HTTP 200 em 0.078194s
+aquecimento 3: HTTP 200 em 0.075259s
+NAME                            READY   STATUS    RESTARTS   AGE
+memory-bound-57458886b8-vs6kf   1/1     Running   0          92s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+horizontalpodautoscaler.autoscaling/memory-bound-hpa created
+[2026-12-08 05:13:04] mem_hpa_agressiva: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 05:32:04] mem_hpa_agressiva: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 05:42:07] mem_hpa_agressiva: 6430 requisições, 66 com falha; 272 linhas em pods.csv
+[2026-12-08 05:42:07] mem_hpa_agressiva: OK
+[2026-12-08 05:43:34] mem_hpa_conservadora: início (hpa/memory-bound-hpa-conservadora.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/memory-bound restarted
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "memory-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.022847s
+aquecimento 2: HTTP 200 em 0.050548s
+aquecimento 3: HTTP 200 em 0.084882s
+NAME                            READY   STATUS    RESTARTS   AGE
+memory-bound-74d97459b5-dtdgh   1/1     Running   0          90s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+horizontalpodautoscaler.autoscaling/memory-bound-hpa created
+[2026-12-08 05:45:14] mem_hpa_conservadora: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 06:04:15] mem_hpa_conservadora: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 06:14:17] mem_hpa_conservadora: 5522 requisições, 30 com falha; 284 linhas em pods.csv
+[2026-12-08 06:14:17] mem_hpa_conservadora: OK
+[2026-12-08 06:15:44] mem_vpa_inplace: início (vpa/memory-bound-vpa-inplace.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/memory-bound restarted
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "memory-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.024150s
+aquecimento 2: HTTP 200 em 0.028438s
+aquecimento 3: HTTP 200 em 0.083805s
+NAME                            READY   STATUS    RESTARTS   AGE
+memory-bound-775cb7d4b5-2z65t   1/1     Running   0          81s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/memory-bound-vpa created
+[2026-12-08 06:17:23] mem_vpa_inplace: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 06:36:23] mem_vpa_inplace: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 06:46:26] mem_vpa_inplace: 6704 requisições, 194 com falha; 114 linhas em pods.csv
+[2026-12-08 06:46:26] mem_vpa_inplace: OK
+[2026-12-08 06:48:07] mem_vpa_recreate: início (vpa/memory-bound-vpa-recreate.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/memory-bound restarted
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "memory-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "memory-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.025147s
+aquecimento 2: HTTP 200 em 0.050293s
+aquecimento 3: HTTP 200 em 0.009046s
+NAME                            READY   STATUS    RESTARTS   AGE
+memory-bound-6fbb645dcf-6pql5   1/1     Running   0          92s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+verticalpodautoscaler.autoscaling.k8s.io/memory-bound-vpa created
+[2026-12-08 06:49:49] mem_vpa_recreate: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 07:08:50] mem_vpa_recreate: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 07:18:52] mem_vpa_recreate: 7496 requisições, 132 com falha; 113 linhas em pods.csv
+[2026-12-08 07:18:52] mem_vpa_recreate: OK
+[2026-12-08 07:20:18] Resumo:
+[2026-12-08 07:20:18]   OK       cpu_hpa_agressiva
+[2026-12-08 07:20:18]   OK       cpu_hpa_conservadora
+[2026-12-08 07:20:18]   OK       cpu_vpa_inplace
+[2026-12-08 07:20:18]   OK       cpu_vpa_recreate
+[2026-12-08 07:20:18]   OK       io_hpa_agressiva
+[2026-12-08 07:20:18]   OK       io_hpa_conservadora
+[2026-12-08 07:20:18]   OK       io_vpa_inplace
+[2026-12-08 07:20:18]   OK       io_vpa_recreate
+[2026-12-08 07:20:19]   OK       mem_hpa_agressiva
+[2026-12-08 07:20:19]   OK       mem_hpa_conservadora
+[2026-12-08 07:20:19]   OK       mem_vpa_inplace
+[2026-12-08 07:20:19]   OK       mem_vpa_recreate

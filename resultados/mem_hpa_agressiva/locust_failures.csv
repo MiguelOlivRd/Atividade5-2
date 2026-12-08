@@ -1,0 +1,3 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,/v1/main/estatisticas,CatchResponseError('Erro HTTP 0'),45,2026-12-08T08:18:50Z,2026-12-08T08:26:16Z
+GET,/v1/main/estatisticas,CatchResponseError('Erro HTTP 500'),21,2026-12-08T08:18:21Z,2026-12-08T08:28:54Z
