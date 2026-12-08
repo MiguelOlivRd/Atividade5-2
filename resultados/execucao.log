@@ -337,3 +337,56 @@ verticalpodautoscaler.autoscaling.k8s.io/memory-bound-vpa created
 [2026-12-08 07:20:19]   OK       mem_hpa_conservadora
 [2026-12-08 07:20:19]   OK       mem_vpa_inplace
 [2026-12-08 07:20:19]   OK       mem_vpa_recreate
+[2026-12-08 14:55:13] Início: 1 casos pendentes, estágios 120:5,180:20,240:50,180:5,240:50,180:5, resfriamento 600s, término previsto ~2026-12-08 15:28
+[2026-12-08 14:55:15] Diferença de relógio (aqui - VM): 0s
+[2026-12-08 14:55:15] cpu_hpa_agressiva: já concluído, pulando
+[2026-12-08 14:55:15] cpu_hpa_conservadora: início (hpa/cpu-bound-hpa-conservadora.yaml)
+No resources found
+No resources found
+No resources found
+deployment.apps/cpu-bound unchanged
+deployment.apps/io-bound configured
+deployment.apps/memory-bound configured
+deployment.apps/cpu-bound unchanged
+deployment.apps/cpu-bound restarted
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "cpu-bound" rollout to finish: 1 old replicas are pending termination...
+deployment "cpu-bound" successfully rolled out
+aquecimento 1: HTTP 200 em 0.031441s
+aquecimento 2: HTTP 200 em 0.009581s
+aquecimento 3: HTTP 200 em 0.013178s
+NAME                        READY   STATUS    RESTARTS   AGE
+cpu-bound-f7b4c67bf-k6jt4   1/1     Running   0          43s
+No resources found
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+horizontalpodautoscaler.autoscaling/cpu-bound-hpa created
+[2026-12-08 14:56:18] cpu_hpa_conservadora: carga 120:5,180:20,240:50,180:5,240:50,180:5
+[2026-12-08 15:15:19] cpu_hpa_conservadora: carga terminada (status 0), registrando a redução por 600s
+[2026-12-08 15:25:21] cpu_hpa_conservadora: 3894 requisições, 9 com falha; 266 linhas em pods.csv
+[2026-12-08 15:25:21] cpu_hpa_conservadora: OK
+[2026-12-08 15:26:00] cpu_vpa_inplace: já concluído, pulando
+[2026-12-08 15:26:00] cpu_vpa_recreate: já concluído, pulando
+[2026-12-08 15:26:00] io_hpa_agressiva: já concluído, pulando
+[2026-12-08 15:26:00] io_hpa_conservadora: já concluído, pulando
+[2026-12-08 15:26:00] io_vpa_inplace: já concluído, pulando
+[2026-12-08 15:26:00] io_vpa_recreate: já concluído, pulando
+[2026-12-08 15:26:00] mem_hpa_agressiva: já concluído, pulando
+[2026-12-08 15:26:00] mem_hpa_conservadora: já concluído, pulando
+[2026-12-08 15:26:00] mem_vpa_inplace: já concluído, pulando
+[2026-12-08 15:26:00] mem_vpa_recreate: já concluído, pulando
+[2026-12-08 15:26:00] Resumo:
+[2026-12-08 15:26:00]   OK       cpu_hpa_agressiva
+[2026-12-08 15:26:00]   OK       cpu_hpa_conservadora
+[2026-12-08 15:26:00]   OK       cpu_vpa_inplace
+[2026-12-08 15:26:00]   OK       cpu_vpa_recreate
+[2026-12-08 15:26:00]   OK       io_hpa_agressiva
+[2026-12-08 15:26:00]   OK       io_hpa_conservadora
+[2026-12-08 15:26:00]   OK       io_vpa_inplace
+[2026-12-08 15:26:00]   OK       io_vpa_recreate
+[2026-12-08 15:26:00]   OK       mem_hpa_agressiva
+[2026-12-08 15:26:00]   OK       mem_hpa_conservadora
+[2026-12-08 15:26:00]   OK       mem_vpa_inplace
+[2026-12-08 15:26:00]   OK       mem_vpa_recreate

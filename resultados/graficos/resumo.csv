@@ -1,0 +1,13 @@
+app,configuracao,requisicoes,falhas,falhas_pct,vazao_rps,mediana_s,p95_s,cpu_req_media,mem_req_media_gib,cpu_uso_medio,mem_uso_medio_gib,replicas_max,seg_sem_pod_pronto,pods_diferentes,reinicios_containers
+cpu-bound,HPA agressiva,4011,4,0.1,3.519,0.87,18.0,1.685,1.685,0.838,0.638,4,0,6,0
+cpu-bound,HPA conservadora,3894,9,0.231,3.416,1.0,14.0,1.39,1.39,0.763,0.548,3,0,3,0
+cpu-bound,VPA InPlaceOrRecreate,3517,0,0.0,3.087,0.85,16.0,1.012,0.5,0.689,0.242,1,0,1,0
+cpu-bound,VPA Recreate,3703,18,0.486,3.248,0.85,11.0,1.02,0.5,0.677,0.214,1,15,2,0
+io-bound,HPA agressiva,4738,2,0.042,4.154,7.6,8.1,0.444,0.889,0.226,0.38,2,0,3,0
+io-bound,HPA conservadora,4760,0,0.0,4.174,7.7,8.1,0.25,0.5,0.125,0.255,1,0,1,0
+io-bound,VPA InPlaceOrRecreate,4726,0,0.0,4.143,7.4,8.4,0.25,0.5,0.121,0.256,1,0,1,0
+io-bound,VPA Recreate,4761,0,0.0,4.177,7.7,8.1,0.25,0.5,0.132,0.262,1,0,1,0
+memory-bound,HPA agressiva,6430,66,1.026,5.643,1.3,11.0,0.736,2.944,0.975,3.262,3,75,3,2
+memory-bound,HPA conservadora,5522,30,0.543,4.845,3.2,9.9,0.692,2.768,0.917,3.119,3,45,3,1
+memory-bound,VPA InPlaceOrRecreate,6704,194,2.894,5.881,2.6,7.5,0.616,1.709,0.804,1.395,1,315,1,0
+memory-bound,VPA Recreate,7496,132,1.761,6.575,1.7,6.1,0.607,1.727,0.844,2.202,1,165,3,0
