@@ -1,0 +1,25 @@
+apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  name: io-bound-vpa
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: io-bound
+  updatePolicy:
+    # redimensiona o pod em execução, sem reiniciar (recria só se não for possível)
+    updateMode: "InPlaceOrRecreate"
+    # o padrão é 2: com 1 réplica o VPA nunca atualizaria o pod
+    minReplicas: 1
+  resourcePolicy:
+    containerPolicies:
+      - containerName: io-bound
+        controlledResources: ["cpu", "memory"]
+        # mínimo = request do Deployment; máximo = o que o HPA alcança no maxReplicas
+        minAllowed:
+          cpu: 250m
+          memory: 512Mi
+        maxAllowed:
+          cpu: "1"
+          memory: 1Gi

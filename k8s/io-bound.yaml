@@ -19,7 +19,15 @@ spec:
           image: miguelolivrd/io_bound:v1
           ports:
             - containerPort: 8084
-
+          env:
+            - name: JAVA_TOOL_OPTIONS
+              value: "-XX:MaxRAMPercentage=75"
+          readinessProbe:
+            httpGet:
+              path: /actuator/health
+              port: 8084
+            initialDelaySeconds: 10
+            periodSeconds: 5
           resources:
             requests:
               cpu: "0.25"
